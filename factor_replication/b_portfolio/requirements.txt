@@ -1,0 +1,8 @@
+# 实测通过的版本（Python 3.13 / Windows）
+pandas==3.1.2
+numpy==2.5.5
+pyarrow==26.0.1
+matplotlib==3.11.2
+
+# 若在其他环境安装失败，可放宽为 >= ，本代码未使用任何已废弃 API：
+# pandas>=2.0  numpy>=1.24  pyarrow>=14  matplotlib>=3.7
